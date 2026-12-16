@@ -22,6 +22,7 @@
      into this file, so they don't need the images folder.)
     images/crate-hemmy.jpg       → Hemmy Productions album cover
     images/crate-pawsitive.jpg   → Pawsitive Strides album cover
+    images/crate-pct.jpg         → Phi Chi Theta album cover
     images/crate-wib.jpg         → Women in Business album cover
     images/crate-skillet.jpg     → The Skillet album cover
     images/crate-whitepaper.jpg  → White Paper album cover
@@ -40,18 +41,18 @@
   --bamboo-wood:#d8c088;   /* wood panels */
   --bamboo-deep:#b89a5a;
   --paper:#fbf7ea;
-  --ink:#1e3123;           /* deep forest text */
-  --forest:#2f5233;
-  --forest-dark:#1f3a24;
-  --moss:#4f7a42;
-  --sage:#8eab7c;
-  --leaf:#c4d6a6;
+  --ink:#3a151b;           /* deep forest text */
+  --forest:#621f2a;
+  --forest-dark:#46131b;
+  --moss:#93293a;
+  --sage:#b9838a;
+  --leaf:#e8c5c3;
   --honey:#c99a3c;
-  --muted:#5f6f55;
-  --dim:#8a8f73;
-  --line:rgba(30,49,35,.18);
-  --vinyl:#141915;
-  --led-green:#9bd35a;
+  --muted:#7a4f55;
+  --dim:#94777b;
+  --line:rgba(58,21,27,.18);
+  --vinyl:#1d1012;
+  --led-green:#f08a9a;
   --led-amber:#e8c14a;
   --led-red:#e0703f;
   --max:1120px;
@@ -100,8 +101,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* ---------- photo placeholders ---------- */
 .photo{
   position:relative;overflow:hidden;
-  background:repeating-linear-gradient(135deg, rgba(47,82,51,.07) 0 10px, transparent 10px 20px), var(--bamboo-2);
-  border:1.5px dashed rgba(47,82,51,.4);
+  background:repeating-linear-gradient(135deg, rgba(98,31,42,.07) 0 10px, transparent 10px 20px), var(--bamboo-2);
+  border:1.5px dashed rgba(98,31,42,.4);
   display:grid;place-items:center;
 }
 .photo::before{
@@ -126,7 +127,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 .brand .mini-disc{width:26px;height:26px;border-radius:50%;
   background:radial-gradient(circle, var(--sage) 0 28%, var(--vinyl) 29% 100%);
-  box-shadow:inset 0 0 0 4px #20261f, 0 1px 2px rgba(0,0,0,.3);}
+  box-shadow:inset 0 0 0 4px #2c191c, 0 1px 2px rgba(0,0,0,.3);}
 .nav ul{list-style:none;display:flex;gap:4px}
 .nav a.tab{
   display:block;text-decoration:none;font-size:12px;letter-spacing:.06em;text-transform:uppercase;
@@ -179,7 +180,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 }
 .btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--forest-dark)}
 .btn.ghost{background:transparent;color:var(--forest);box-shadow:inset 0 0 0 1.5px var(--forest)}
-.btn.ghost:hover{background:rgba(47,82,51,.07)}
+.btn.ghost:hover{background:rgba(98,31,42,.07)}
 
 /* turntable */
 .deck{
@@ -189,14 +190,14 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 }
 .platter{
   position:absolute;left:6%;top:8%;width:72%;aspect-ratio:1;border-radius:50%;
-  background:radial-gradient(circle, #3a3f39 0 60%, #2a2f29 61% 100%);
+  background:radial-gradient(circle, #3a3f39 0 60%, #362225 61% 100%);
   box-shadow:0 8px 18px rgba(0,0,0,.35), inset 0 0 0 6px #4a504a;
 }
 .record{
   position:absolute;inset:4%;border-radius:50%;
   background:
     radial-gradient(circle, transparent 0 31%, rgba(255,255,255,.04) 31.5%, transparent 32.5%),
-    repeating-radial-gradient(circle, #111 0 1.2px, #1c1f1b 1.6px 2.6px),
+    repeating-radial-gradient(circle, #111 0 1.2px, #231719 1.6px 2.6px),
     var(--vinyl);
   box-shadow:inset 0 0 0 2px #050505;
   animation:spin 1.8s linear infinite;animation-play-state:paused;
@@ -226,7 +227,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 .arm:hover .rod{transform:translateX(-50%) rotate(12deg)}
 .deck.playing .arm .rod{transform:translateX(-50%) rotate(31deg)}
 .deck:not(.playing) .arm{animation:nudge 2.4s ease-in-out infinite}
-@keyframes nudge{0%,100%{box-shadow:0 4px 8px rgba(0,0,0,.35),0 0 0 0 rgba(79,122,66,.55)}50%{box-shadow:0 4px 8px rgba(0,0,0,.35),0 0 0 10px rgba(79,122,66,0)}}
+@keyframes nudge{0%,100%{box-shadow:0 4px 8px rgba(0,0,0,.35),0 0 0 0 rgba(147,41,58,.55)}50%{box-shadow:0 4px 8px rgba(0,0,0,.35),0 0 0 10px rgba(147,41,58,0)}}
 .knobs{position:absolute;right:7%;bottom:9%;display:flex;flex-direction:column;gap:12px;align-items:center}
 .knob{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%, #fbf8ef, #a9a594);
   box-shadow:0 3px 6px rgba(0,0,0,.3);position:relative}
@@ -253,7 +254,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 .polaroid .photo{aspect-ratio:4/5;border-radius:2px}
 .polaroid .cap{position:absolute;bottom:12px;left:10px;right:10px;text-align:center;font-family:var(--hand);font-size:22px;color:var(--ink);line-height:1.1}
 .tape{position:absolute;top:-14px;left:50%;width:110px;height:30px;transform:translateX(-50%) rotate(3deg);
-  background:rgba(142,171,124,.6);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+  background:rgba(185,131,138,.6);box-shadow:0 1px 2px rgba(0,0,0,.15)}
 .liner p{color:var(--ink);margin-bottom:16px;max-width:60ch}
 .liner p.big{font-family:var(--display);font-size:clamp(22px,2.6vw,28px);line-height:1.3;color:var(--forest-dark);font-weight:400}
 .liner p.big em{color:var(--moss)}
@@ -282,7 +283,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
   width:28%;height:14%;border-radius:40px;background:#6e5a2c;box-shadow:inset 0 3px 6px rgba(0,0,0,.5);
 }
 .crate-bin .stencil{position:absolute;bottom:16%;font-family:"Lato",sans-serif;font-weight:900;letter-spacing:.22em;
-  font-size:13px;color:rgba(31,58,36,.7);text-transform:uppercase;text-align:center;line-height:1.4}
+  font-size:13px;color:rgba(70,19,27,.7);text-transform:uppercase;text-align:center;line-height:1.4}
 .sleeve{
   position:absolute;left:0;right:0;top:0;aspect-ratio:1;border-radius:3px;
   transform-origin:50% 100%;transition:transform .55s cubic-bezier(.3,.7,.2,1), filter .4s;
@@ -296,7 +297,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 .sleeve .tab-spine{position:absolute;top:8px;right:10px;z-index:3;font-size:10px;letter-spacing:.12em;
   background:var(--paper);color:var(--ink);padding:2px 7px;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.2)}
 .sleeve .pull-hint{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:10px 12px;font-size:11px;letter-spacing:.12em;
-  text-transform:uppercase;background:linear-gradient(transparent, rgba(20,35,22,.7));color:var(--paper);
+  text-transform:uppercase;background:linear-gradient(transparent, rgba(42,13,18,.7));color:var(--paper);
   opacity:0;transition:opacity .3s}
 .sleeve.current .pull-hint{opacity:1}
 .sleeve.current:hover{transform:translateY(-14px) rotateX(4deg) !important}
@@ -322,6 +323,10 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 .art-wib{background:var(--moss)}
 .art-wib .shape{position:absolute;left:10%;right:10%;bottom:12%;height:52%;
   background:radial-gradient(circle at 30% 50%, var(--paper) 0 22%, transparent 23%), radial-gradient(circle at 70% 50%, var(--honey) 0 22%, transparent 23%)}
+.art-pct{background:var(--forest-dark)}
+.art-pct .shape{position:absolute;left:50%;bottom:10%;width:62%;aspect-ratio:1;transform:translateX(-50%);
+  background:conic-gradient(from 0deg, var(--honey) 0 25%, var(--leaf) 25% 50%, var(--honey) 50% 75%, var(--leaf) 75%);
+  clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
 .art-skillet{background:repeating-linear-gradient(90deg,var(--sage) 0 26px,var(--paper) 26px 52px)}
 .art-skillet .c-title{color:var(--forest-dark);background:var(--paper);padding:6px 8px;left:10px;top:10px;right:auto;max-width:72%}
 .art-skillet .shape{position:absolute;left:50%;bottom:12%;width:40%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:var(--forest)}
@@ -341,7 +346,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 .art-quest .shape::after{content:"";position:absolute;right:4%;top:6%;width:30%;aspect-ratio:1;border-radius:0 70% 0 70%;background:var(--forest);transform:rotate(-20deg)}
 .art-next{background:var(--bamboo-2)}
 .art-next .c-title{color:var(--muted)}
-.art-next .shape{position:absolute;inset:18% 18% 14%;border:2px dashed rgba(47,82,51,.4);border-radius:50%}
+.art-next .shape{position:absolute;inset:18% 18% 14%;border:2px dashed rgba(98,31,42,.4);border-radius:50%}
 .art-next .shape::after{content:"SEALED";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-12deg);
   font-size:13px;letter-spacing:.3em;color:var(--forest);border:2px solid var(--forest);padding:4px 10px}
 
@@ -349,7 +354,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 .station{
   display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:40px;align-items:start;
   border-radius:14px;padding:34px;margin-top:30px;
-  box-shadow:0 30px 60px rgba(30,50,30,.3), inset 0 2px 0 rgba(255,255,255,.08);
+  box-shadow:0 30px 60px rgba(60,20,27,.3), inset 0 2px 0 rgba(255,255,255,.08);
   scroll-margin-top:90px;
 }
 .station[hidden]{display:none}
@@ -357,7 +362,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 .pull .disc{
   position:absolute;inset:3%;border-radius:50%;
   background:radial-gradient(circle, transparent 0 31%, rgba(255,255,255,.05) 31.5%, transparent 32.5%),
-    repeating-radial-gradient(circle,#121412 0 1.2px,#1d201c 1.6px 2.6px);
+    repeating-radial-gradient(circle,#121412 0 1.2px,#25171a 1.6px 2.6px);
   box-shadow:0 10px 24px rgba(0,0,0,.45);
   transform:translateX(0);transition:transform .9s cubic-bezier(.3,.7,.2,1);
 }
@@ -398,8 +403,8 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 /* ---------- mixing console (skills) ---------- */
 .console{
   border-radius:14px;padding:28px 26px 22px;
-  background:linear-gradient(180deg,#26372a,#1b281e);background-clip:padding-box;
-  box-shadow:0 30px 60px rgba(30,50,30,.3), inset 0 1px 0 rgba(255,255,255,.07);
+  background:linear-gradient(180deg,#411c22,#2f1418);background-clip:padding-box;
+  box-shadow:0 30px 60px rgba(60,20,27,.3), inset 0 1px 0 rgba(255,255,255,.07);
   border:10px solid transparent;position:relative;isolation:isolate;color:var(--paper);
 }
 .console::before{
@@ -408,26 +413,26 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 }
 .console-top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px;flex-wrap:wrap}
 .console-top .brandplate{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--leaf);
-  border:1px solid #3d5442;padding:5px 10px;border-radius:3px;background:#162019}
+  border:1px solid #622f37;padding:5px 10px;border-radius:3px;background:#261014}
 .console-top .note{font-family:var(--hand);font-size:21px;color:var(--leaf)}
-.channels{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;overflow-x:auto;padding-bottom:6px}
-.ch{background:#162019;border-radius:8px;padding:14px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:12px;
-  box-shadow:inset 0 0 0 1px #2f4434;min-width:88px}
+.channels{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;overflow-x:auto;padding-bottom:6px}
+.ch{background:#261014;border-radius:8px;padding:14px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:12px;
+  box-shadow:inset 0 0 0 1px #50232a;min-width:88px}
 .ch .mini-knobs{display:flex;gap:8px}
 .ch .mk{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#efe9d6,#8a8873);position:relative;transform:rotate(var(--r,0deg))}
 .ch .mk::after{content:"";position:absolute;left:50%;top:2px;width:2px;height:6px;background:#222;transform:translateX(-50%)}
 .ch .body{display:flex;gap:10px;align-items:stretch;height:200px}
 .meter{width:8px;display:flex;flex-direction:column-reverse;gap:3px}
-.meter i{flex:1;border-radius:1px;background:#26332a;transition:background .12s, box-shadow .12s}
+.meter i{flex:1;border-radius:1px;background:#3c1d22;transition:background .12s, box-shadow .12s}
 .meter i.on{background:var(--led-green);box-shadow:0 0 6px var(--led-green)}
 .meter i.on.amber{background:var(--led-amber);box-shadow:0 0 6px var(--led-amber)}
 .meter i.on.red{background:var(--led-red);box-shadow:0 0 6px var(--led-red)}
 .fader{position:relative;width:28px}
-.fader .slot{position:absolute;left:50%;top:6px;bottom:6px;width:5px;transform:translateX(-50%);background:#070a08;border-radius:3px;box-shadow:inset 0 1px 2px #000}
-.fader .ticks{position:absolute;left:0;right:0;top:6px;bottom:6px;background:repeating-linear-gradient(180deg,#3d5442 0 1px,transparent 1px 10%);
+.fader .slot{position:absolute;left:50%;top:6px;bottom:6px;width:5px;transform:translateX(-50%);background:#0c0506;border-radius:3px;box-shadow:inset 0 1px 2px #000}
+.fader .ticks{position:absolute;left:0;right:0;top:6px;bottom:6px;background:repeating-linear-gradient(180deg,#622f37 0 1px,transparent 1px 10%);
   mask:linear-gradient(90deg,#000 0 22%,transparent 22% 78%,#000 78%);-webkit-mask:linear-gradient(90deg,#000 0 22%,transparent 22% 78%,#000 78%)}
 .fader .cap{position:absolute;left:50%;width:28px;height:36px;transform:translate(-50%,50%);border-radius:4px;
-  background:linear-gradient(180deg,#f6f1e2 0 45%,#2f5233 45% 55%,#ddd5bf 55%);
+  background:linear-gradient(180deg,#f6f1e2 0 45%,#621f2a 45% 55%,#ddd5bf 55%);
   box-shadow:0 4px 8px rgba(0,0,0,.5), inset 0 1px 0 #fff;transition:bottom .5s cubic-bezier(.3,.8,.2,1)}
 .fader.dragging .cap{transition:none}
 .ch .tape-label{
@@ -437,14 +442,14 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 }
 .ch:nth-child(even) .tape-label{transform:rotate(1.5deg)}
 .console-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
-.patch{background:#162019;border-radius:8px;padding:16px;box-shadow:inset 0 0 0 1px #2f4434}
+.patch{background:#261014;border-radius:8px;padding:16px;box-shadow:inset 0 0 0 1px #50232a}
 .patch h4{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--honey);margin-bottom:10px}
 .patch ul{list-style:none;font-size:12.5px;color:#e8e4d2}
-.patch li{padding:3px 0;border-bottom:1px dotted #2f4434}
+.patch li{padding:3px 0;border-bottom:1px dotted #50232a}
 .patch li:last-child{border:0}
 .patch .certs a{text-decoration:none;color:#e8e4d2;transition:color .2s}
 .patch .certs a:hover{color:var(--leaf);text-decoration:underline}
-@media (max-width:860px){.channels{grid-template-columns:repeat(7,88px)}.console-foot{grid-template-columns:1fr}}
+@media (max-width:860px){.channels{grid-template-columns:repeat(8,88px)}.console-foot{grid-template-columns:1fr}}
 
 /* ---------- personal picks (hobbies as vinyl) ---------- */
 .picks{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
@@ -453,8 +458,8 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
   position:relative;aspect-ratio:1;border-radius:50%;margin-bottom:16px;
   background:
     radial-gradient(circle, transparent 0 34%, rgba(255,255,255,.05) 34.5%, transparent 35.5%),
-    repeating-radial-gradient(circle,#121412 0 1.2px,#1e221d 1.6px 2.6px);
-  box-shadow:0 16px 30px rgba(40,40,20,.3), inset 0 0 0 2px #050605;
+    repeating-radial-gradient(circle,#121412 0 1.2px,#27181a 1.6px 2.6px);
+  box-shadow:0 16px 30px rgba(40,40,20,.3), inset 0 0 0 2px #070405;
   transition:transform .6s cubic-bezier(.3,.7,.2,1);
 }
 .pick .vinyl::after{ /* sheen */
@@ -475,7 +480,7 @@ body.playing .now .dot{background:var(--moss);box-shadow:0 0 10px var(--moss);an
 .pick .side{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--moss)}
 .pick h4{font-family:var(--display);font-weight:600;font-size:22px;line-height:1.1;margin:4px 0 6px;color:var(--forest-dark)}
 .pick p{font-size:13px;color:var(--muted);max-width:28ch;margin:0 auto}
-.quote-card{border-radius:10px;padding:34px;margin-top:44px;color:var(--paper);box-shadow:0 18px 36px rgba(30,50,30,.25);text-align:center}
+.quote-card{border-radius:10px;padding:34px;margin-top:44px;color:var(--paper);box-shadow:0 18px 36px rgba(60,20,27,.25);text-align:center}
 .quote-card blockquote{font-family:var(--display);font-style:italic;font-size:clamp(22px,2.6vw,30px);line-height:1.25}
 .quote-card cite{display:block;margin-top:12px;font-style:normal;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--leaf)}
 @media (max-width:900px){.picks{grid-template-columns:repeat(2,1fr)}}
@@ -509,11 +514,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .site-frame{position:fixed;inset:0;pointer-events:none;z-index:70}
 .site-frame span{position:absolute;opacity:.9}
 .site-frame .top,.site-frame .bottom{left:6px;right:6px;height:16px;
-  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='16' viewBox='0 0 56 16'><path d='M0 8 C7 8 11 2 17 3.5 C22 5 21 12.5 16 12 C11 11.5 12 4 19.5 4 C27 4 31 8 38 8 C44 8 48 6 56 8' fill='none' stroke='%232f5233' stroke-width='1.3' stroke-linecap='round'/></svg>") repeat-x center/56px 16px}
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='16' viewBox='0 0 56 16'><path d='M0 8 C7 8 11 2 17 3.5 C22 5 21 12.5 16 12 C11 11.5 12 4 19.5 4 C27 4 31 8 38 8 C44 8 48 6 56 8' fill='none' stroke='%23621f2a' stroke-width='1.3' stroke-linecap='round'/></svg>") repeat-x center/56px 16px}
 .site-frame .top{top:6px}
 .site-frame .bottom{bottom:6px;transform:scaleY(-1)}
 .site-frame .left,.site-frame .right{top:6px;bottom:6px;width:16px;
-  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='56' viewBox='0 0 16 56'><path d='M8 0 C8 7 2 11 3.5 17 C5 22 12.5 21 12 16 C11.5 11 4 12 4 19.5 C4 27 8 31 8 38 C8 44 6 48 8 56' fill='none' stroke='%232f5233' stroke-width='1.3' stroke-linecap='round'/></svg>") repeat-y center/16px 56px}
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='56' viewBox='0 0 16 56'><path d='M8 0 C8 7 2 11 3.5 17 C5 22 12.5 21 12 16 C11.5 11 4 12 4 19.5 C4 27 8 31 8 38 C8 44 6 48 8 56' fill='none' stroke='%23621f2a' stroke-width='1.3' stroke-linecap='round'/></svg>") repeat-y center/16px 56px}
 .site-frame .left{left:6px}
 .site-frame .right{right:6px;transform:scaleX(-1)}
 @media (max-width:600px){
@@ -545,22 +550,22 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
 @media (max-width:900px){.crates{grid-template-columns:1fr}}
 
 /* ---------- retro diner jukebox ---------- */
-.jukebox{max-width:560px;margin:0 auto;position:relative;filter:drop-shadow(0 30px 40px rgba(40,50,30,.28))}
+.jukebox{max-width:560px;margin:0 auto;position:relative;filter:drop-shadow(0 30px 40px rgba(60,20,27,.28))}
 .jb-arch{
   position:relative;isolation:isolate;border-radius:280px 280px 16px 16px;padding:26px 26px 16px;
-  background:linear-gradient(180deg,#2f5233,#1f3a24);border:9px solid transparent;background-clip:padding-box;
+  background:linear-gradient(180deg,#621f2a,#46131b);border:9px solid transparent;background-clip:padding-box;
 }
 .jb-arch::before{ /* neon tube around the dome */
   content:"";position:absolute;inset:-9px;border-radius:inherit;z-index:-1;padding:9px;
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
   background:linear-gradient(90deg,var(--honey),var(--leaf),#f3d27a,var(--sage),var(--honey));background-size:300% 100%;
-  animation:neon 6s linear infinite;box-shadow:0 0 18px rgba(232,193,74,.55),0 0 40px rgba(196,214,166,.35);
+  animation:neon 6s linear infinite;box-shadow:0 0 18px rgba(232,193,74,.55),0 0 40px rgba(232,197,195,.35);
 }
 .jukebox.playing .jb-arch::before{animation-duration:1.6s}
 @keyframes neon{to{background-position:300% 0}}
 .jb-window{
   position:relative;aspect-ratio:2/1.08;border-radius:240px 240px 8px 8px;overflow:hidden;
-  background:radial-gradient(ellipse at 50% 110%, #3d5a40 0 30%, #15241a 70%);
+  background:radial-gradient(ellipse at 50% 110%, #6a2d37 0 30%, #2b0e13 70%);
   box-shadow:inset 0 0 0 3px #c9c6ba, inset 0 0 0 7px #8e8b80, inset 0 10px 30px rgba(0,0,0,.6);
 }
 .jb-window::before{ /* chrome sunburst */
@@ -570,8 +575,8 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
 .jb-disc{
   position:absolute;left:50%;bottom:-36%;width:66%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;
   background:radial-gradient(circle, transparent 0 31%, rgba(255,255,255,.05) 31.5%, transparent 32.5%),
-    repeating-radial-gradient(circle,#111 0 1.2px,#1e221d 1.6px 2.6px);
-  box-shadow:0 0 0 2px #050605, 0 -6px 24px rgba(0,0,0,.5);
+    repeating-radial-gradient(circle,#111 0 1.2px,#27181a 1.6px 2.6px);
+  box-shadow:0 0 0 2px #070405, 0 -6px 24px rgba(0,0,0,.5);
 }
 .jb-disc .spin{position:absolute;inset:0;border-radius:50%;animation:spin 1.8s linear infinite;animation-play-state:paused}
 .jukebox.playing .jb-disc .spin{animation-play-state:running}
@@ -579,7 +584,7 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
   background:conic-gradient(from 20deg, transparent 0 9%, rgba(255,255,255,.12) 13%, transparent 19% 52%, rgba(255,255,255,.07) 58%, transparent 64%)}
 .jb-disc .lbl{position:absolute;inset:32%;border-radius:50%;display:grid;place-items:center;text-align:center;padding:8% 10% 30%;
   font-size:10px;letter-spacing:.08em;text-transform:uppercase;line-height:1.25;color:var(--ink);transition:background .4s}
-.jb-disc .lbl::after{content:"";position:absolute;left:47%;top:47%;width:6%;height:6%;border-radius:50%;background:#15241a}
+.jb-disc .lbl::after{content:"";position:absolute;left:47%;top:47%;width:6%;height:6%;border-radius:50%;background:#2b0e13}
 .jb-marquee{
   margin:14px auto 0;max-width:86%;text-align:center;background:var(--paper);color:var(--ink);border-radius:6px;padding:8px 12px;
   font-size:11px;letter-spacing:.14em;text-transform:uppercase;box-shadow:inset 0 0 0 2px #c9c6ba;white-space:nowrap;overflow:hidden;text-overflow:ellipsis
@@ -590,7 +595,7 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
   background:linear-gradient(90deg,#b9b6aa,#f3f1ea 30%,#d9d6cc 60%,#a9a699);border-left:9px solid var(--forest-dark);border-right:9px solid var(--forest-dark);
 }
 .jb-tube{border-radius:10px;position:relative;overflow:hidden;
-  background:linear-gradient(180deg,rgba(232,193,74,.85),rgba(142,171,124,.85));box-shadow:inset 0 0 0 2px rgba(255,255,255,.5),0 0 12px rgba(232,193,74,.5)}
+  background:linear-gradient(180deg,rgba(232,193,74,.85),rgba(185,131,138,.85));box-shadow:inset 0 0 0 2px rgba(255,255,255,.5),0 0 12px rgba(232,193,74,.5)}
 .jb-tube::before{content:"";position:absolute;left:0;right:0;top:0;height:200%;
   background-image:radial-gradient(circle at 50% 10%,rgba(255,255,255,.85) 0 3px,transparent 4px),radial-gradient(circle at 35% 45%,rgba(255,255,255,.7) 0 2px,transparent 3px),radial-gradient(circle at 65% 75%,rgba(255,255,255,.8) 0 2.5px,transparent 3.5px);
   background-size:100% 60px;animation:bubbles 4s linear infinite}
@@ -621,10 +626,10 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
 .jb-btn.main{width:58px;height:58px;font-size:18px;background:radial-gradient(circle at 35% 30%,#f3d27a,var(--honey));box-shadow:0 4px 0 #8f6b22,0 6px 12px rgba(0,0,0,.25)}
 .jb-slot{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);text-align:center;margin-left:6px}
 .jb-slot i{display:block;width:6px;height:26px;margin:0 auto 4px;border-radius:3px;background:#2b2b2b;box-shadow:inset 0 1px 2px #000}
-#jukeboxEmbed{border-radius:10px;overflow:hidden;min-height:80px;background:rgba(31,58,36,.12)}
+#jukeboxEmbed{border-radius:10px;overflow:hidden;min-height:80px;background:rgba(70,19,27,.12)}
 .jb-base{
   height:86px;border-radius:0 0 22px 22px;position:relative;
-  background:repeating-linear-gradient(90deg,#1b2a1e 0 6px,#2f4a35 6px 9px),#1f3a24;
+  background:repeating-linear-gradient(90deg,#321318 0 6px,#58212a 6px 9px),#46131b;
   border:9px solid var(--forest-dark);border-top:0;
 }
 .jb-base span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:10px;letter-spacing:.26em;text-transform:uppercase;
@@ -678,7 +683,7 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
       <div class="majors"><span>Finance Major</span><span class="float-dot" aria-hidden="true"></span><span>PPE Minor</span></div>
       <dl class="credits">
         <dt>Studio</dt><dd>Rutgers Business School</dd>
-        <dt>Release</dt><dd>Class of May 2029</dd>
+        <dt>Release</dt><dd>Class of May 2028</dd>
         <dt>Hometown</dt><dd>Monroe Township, NJ</dd>
       </dl>
       <div class="btn-row">
@@ -736,13 +741,13 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
       <div class="liner reveal">
 
         <div class="pressing">
-          <h3><span>Pressing info</span><span>Cat. RBS-2029</span></h3>
+          <h3><span>Pressing info</span><span>Cat. RBS-2028</span></h3>
           <dl>
             <div class="row"><dt>School</dt><dd>Rutgers Business School, New Brunswick, NJ</dd></div>
             <div class="row"><dt>Degree</dt><dd>B.S. Finance · Minor in PPE</dd></div>
-            <div class="row"><dt>Expected</dt><dd>May 2029</dd></div>
+            <div class="row"><dt>Expected</dt><dd>May 2028</dd></div>
             <div class="row"><dt>GPA</dt><dd>3.90 / 4.00</dd></div>
-            <div class="row"><dt>Coursework</dt><dd>Financial Management · Financial Accounting · Micro &amp; Macroeconomics · Business Statistics · Supply Chain Mechanics · Computer Applications for Business · Writing for Business &amp; the Professions</dd></div>
+            <div class="row"><dt>Coursework</dt><dd>Financial Management · Financial Accounting · Micro &amp; Macroeconomics · Business Statistics · Supply Chain Management · Computer Applications for Business · Writing for Business &amp; the Professions</dd></div>
           </dl>
           <span class="stamp">In stock</span>
         </div>
@@ -821,6 +826,7 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
         <div class="ch" data-level="90"><div class="mini-knobs"><span class="mk" style="--r:-70deg"></span><span class="mk" style="--r:10deg"></span></div><div class="body"><div class="meter"></div><div class="fader"><div class="slot"></div><div class="ticks"></div><div class="cap"></div></div></div><div class="tape-label">Canva</div></div>
         <div class="ch" data-level="60"><div class="mini-knobs"><span class="mk" style="--r:0deg"></span><span class="mk" style="--r:-35deg"></span></div><div class="body"><div class="meter"></div><div class="fader"><div class="slot"></div><div class="ticks"></div><div class="cap"></div></div></div><div class="tape-label">HTML &amp; CSS</div></div>
         <div class="ch" data-level="55"><div class="mini-knobs"><span class="mk" style="--r:60deg"></span><span class="mk" style="--r:-15deg"></span></div><div class="body"><div class="meter"></div><div class="fader"><div class="slot"></div><div class="ticks"></div><div class="cap"></div></div></div><div class="tape-label">Agentic Workflow Design</div></div>
+        <div class="ch" data-level="65"><div class="mini-knobs"><span class="mk" style="--r:-25deg"></span><span class="mk" style="--r:-15deg"></span></div><div class="body"><div class="meter"></div><div class="fader"><div class="slot"></div><div class="ticks"></div><div class="cap"></div></div></div><div class="tape-label">UI/UX Design</div></div>
       </div>
 
       <div class="console-foot">
@@ -831,6 +837,7 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
             <li>Partner and deal screening</li>
             <li>Data reconciliation &amp; tracking</li>
             <li>Client relationship management</li>
+            <li>Budgeting, ROI &amp; sponsorships</li>
           </ul>
         </div>
         <div class="patch">
@@ -944,7 +951,7 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
       <a class="line" href="https://www.instagram.com/anjali_mallela_/" target="_blank" rel="noopener"><span>Instagram</span><span>@anjali_mallela_</span><span class="arrow">↗</span></a>
       <div class="perf"></div>
       <div class="barcode" aria-hidden="true"></div>
-      <div class="serial">A M · 2 0 2 9 · N J</div>
+      <div class="serial">A M · 2 0 2 8 · N J</div>
     </div>
   </div>
 </section>
@@ -971,17 +978,17 @@ body.playing .np-head .eq i:nth-child(3){animation-delay:-.55s}
 const WORK = [
   {
     id:"hemmy", title:"Hemmy Productions", sub:"Finance & Business Analyst Intern",
-    artist:"Hemmy Productions LLC", label:"Remote", year:"Aug 2026 – Present", cat:"AM-001", genre:"Finance",
+    artist:"Hemmy Productions LLC", label:"Remote", year:"Aug 2026 – Dec 2026", cat:"AM-001", genre:"Finance",
     art:"art-hemmy", photo:"images/crate-hemmy.jpg", labelColor:"var(--leaf)",
-    tagline:"Researching financing partners and investor fit for a production company's film slate.",
+    tagline:"Researched financing partners and investor fit for a production company's film slate.",
     tracks:[
-      ["Deal Ranges","Evaluate deal ranges, project fit and financing structures against the firm's active development slate."],
-      ["Partner Screen","Prioritize outreach across 15+ prospective financing partners based on capital availability and strategic fit."],
-      ["Rewind","Audit past institutional outreach data to refine the startup's partnership criteria."],
-      ["The Pitch","Deliver investor assessments and market research to senior leadership to shape fundraising strategy and deal positioning."]
+      ["Deal Ranges","Evaluated deal ranges, project fit and financing structures against the firm's active development slate."],
+      ["Partner Screen","Prioritized outreach across 15+ prospective financing partners based on capital availability and strategic fit."],
+      ["Rewind","Analyzed past institutional outreach data in Excel to segment the startup's partnership criteria and isolate high-yield distribution channels."],
+      ["The Pitch","Delivered 6 investor assessments and market research briefs to senior leadership, turning film financing trends into a fundraising strategy for partner projects heading into syndication."]
     ],
-    tools:["Market research","Investor assessment","Outreach data analysis","Financing structures"],
-    outcomes:["15+ financing partners evaluated","Sharper partnership criteria","Fundraising strategy input for leadership"]
+    tools:["Excel","Market research","Investor assessment","Outreach data analysis","Financing structures"],
+    outcomes:["15+ financing partners evaluated","6 investor assessments delivered","Segmented partnership criteria","Fundraising strategy for syndication"]
   },
   {
     id:"pawsitive", title:"Pawsitive Strides", sub:"Founder · Self-released",
@@ -992,28 +999,42 @@ const WORK = [
       ["Day One","Founded an independent pet care business from the ground up."],
       ["Regulars","Built 15+ long-term client relationships, with 93% of clients returning through custom plans."],
       ["Breed, Temperament, Lifestyle","Designed individual training and care plans for 20+ dogs based on breed, temperament and each owner's goals."],
-      ["Keeping Time","Tracked hours, client communication, billing, supplies and policies to keep every visit on schedule."]
+      ["Keeping Time","Tracked hours, client communication, billing, supplies and policies in Excel to keep every visit on schedule."]
     ],
-    tools:["Custom care plans","Scheduling logs","Billing records","Client communication"],
+    tools:["Excel","Custom care plans","Scheduling & billing records","Client communication"],
     outcomes:["93% repeat-client rate","98% on-time services","20+ dogs cared for","$400+ in monthly revenue"]
   },
   {
+    id:"pct", title:"Phi Chi Theta", sub:"Director of Fundraising",
+    artist:"Phi Chi Theta Fraternity", label:"New Brunswick, NJ", year:"Nov 2026 – Present", cat:"AM-003", genre:"Leadership · Finance",
+    art:"art-pct", photo:"images/crate-pct.jpg", labelColor:"var(--honey)",
+    tagline:"Bringing in sponsors and running the numbers behind the chapter's flagship events.",
+    tracks:[
+      ["Sponsor Hunt","Catalog and onboard 12+ professional firms, regional businesses and local restaurants as sponsors for flagship chapter events."],
+      ["Raise the Capital","Generated $1,500+ in sponsorship capital to reinvest in future events."],
+      ["The Ledger","Audit a $1,000+ semester fundraising budget and track every revenue stream in Excel."],
+      ["Return on Investment","Optimize event ROI and cut overhead across 5 campaigns, laying the groundwork for 3 large semester conferences."]
+    ],
+    tools:["Excel","Budget auditing","Revenue tracking","Sponsorship outreach"],
+    outcomes:["12+ sponsors onboarded","$1,500+ raised","5 campaigns optimized","3 conferences in planning"]
+  },
+  {
     id:"wib", title:"The Mentorship Match", sub:"Director of Mentorship · WIB",
-    artist:"Rutgers Women in Business", label:"New Brunswick, NJ", year:"Apr 2026 – Present", cat:"AM-003", genre:"Leadership",
+    artist:"Rutgers Women in Business", label:"New Brunswick, NJ", year:"Apr 2026 – Present", cat:"AM-004", genre:"Leadership",
     art:"art-wib", photo:"images/crate-wib.jpg", labelColor:"var(--paper)",
     tagline:"Running a mentorship program that pairs members with the right people for where they want to go.",
     tracks:[
       ["Profiles","Evaluate mentee and mentor profiles to design pairings around each member's career goals."],
       ["Forty Pairs","Lead a structured mentorship program matching 40+ pairs, aiming for an 85% satisfaction rate."],
-      ["Panel Season","Coordinate a committee reaching 100+ professionals in finance, consulting and law for 6+ panels each semester."],
-      ["Giving Back","Host fundraisers raising $1,000+, with part of the proceeds going to Big Brothers Big Sisters of America."]
+      ["Panel Season","Coordinate a committee reaching 100+ professionals in finance, consulting and law to host 6+ semester-long panel events."],
+      ["Conference Circuit","Raise $1,000+ through hosted conferences that promote the program."]
     ],
     tools:["Committee leadership","Professional outreach","Event planning","Fundraising"],
-    outcomes:["40+ mentorship pairs","100+ professionals engaged","6+ panels per semester","8–15 new members a year","$1,000+ raised"]
+    outcomes:["40+ mentorship pairs","100+ professionals engaged","6+ panels per semester","$1,000+ raised through conferences"]
   },
   {
     id:"skillet", title:"The Skillet, by Sal", sub:"Hostess",
-    artist:"The Skillet, by Sal", label:"Freehold, NJ", year:"Aug 2026 – Present", cat:"AM-004", genre:"Hospitality",
+    artist:"The Skillet, by Sal", label:"Freehold, NJ", year:"Aug 2026 – Present", cat:"AM-005", genre:"Hospitality",
     art:"art-skillet", photo:"images/crate-skillet.jpg", labelColor:"var(--sage)",
     tagline:"Keeping a high-volume dining room moving, one table at a time.",
     tracks:[
@@ -1044,18 +1065,18 @@ const PROJECTS = [
     outcomes:["Fastest growth at 0 dBA: 0.04375 cm/day","Statistically significant result (F value > F critical)","Fewer faltered leaves in the 100 dBA samples","Final AP Research Road Show poster"]
   },
   {
-    id:"whitepaper", title:"The White Paper", sub:"Writer · Research",
+    id:"whitepaper", title:"The White Paper", sub:"Writer · Municipal Policy",
     artist:"Anjali Mallela", label:"New Brunswick, NJ", year:"Sep 2024 – May 2026", cat:"AM-102", genre:"Research",
     art:"art-white", photo:"images/crate-whitepaper.jpg", labelColor:"var(--leaf)",
-    tagline:"Research on how Monroe Township residents handle waste, turned into a plan the town could act on.",
+    tagline:"A municipal policy white paper on how Monroe Township residents handle waste, turned into a plan the town could act on.",
     tracks:[
-      ["Field Recordings","Used content analysis and experimental surveys to study residents' waste habits."],
+      ["Field Recordings","Used content analysis and experimental surveys to gather quantitative and qualitative data on residents' waste habits."],
       ["Deep Cuts","Synthesized findings from 20+ peer-reviewed sources through EBSCO, JSTOR and other databases."],
-      ["The Proposal","Turned the research into actionable business strategy recommendations and a shareable implementation plan."],
-      ["Town Hall","Advised 2 members of the Monroe Township Planning Board on next steps."]
+      ["The Proposal","Turned the research into actionable strategy recommendations and a shareable implementation plan."],
+      ["Town Hall","Advised the Monroe Township Municipal Planning Board, and the plan is now queued for local government review."]
     ],
-    tools:["Content analysis","Experimental surveys","EBSCO","JSTOR","Technical writing"],
-    outcomes:["20+ peer-reviewed sources","Shareable implementation plan","Briefed 2 Planning Board members"]
+    tools:["Content analysis","Experimental surveys","Mixed-methods data","EBSCO","JSTOR","Technical writing"],
+    outcomes:["20+ peer-reviewed sources","Advised the Municipal Planning Board","Plan queued for local government review"]
   },
   {
     id:"site", title:"This Site", sub:"Personal portfolio",
@@ -1260,7 +1281,7 @@ const JUKEBOX = [
   // { title:"Song name", artist:"Artist", spotify:"https://open.spotify.com/track/..." },
 ];
 const JUKEBOX_SLOTS = 8;   // how many title cards the jukebox shows
-const DISC_COLORS = ["var(--honey)","var(--leaf)","var(--sage)","var(--paper)","#f3d27a","#d8e6c0"];
+const DISC_COLORS = ["var(--honey)","var(--leaf)","var(--sage)","var(--paper)","#f3d27a","#efc9c6"];
 
 const jbEl = document.getElementById("jukeboxEl");
 const jbCards = document.getElementById("jbCards");
